@@ -232,9 +232,9 @@ go-ahead. The exception is phases 1 to 3, which were asked for together and shar
 | Phase | Result | Status |
 | --- | --- | --- |
 | [0. Repository setup](#phase-0-repository-setup) | Rules, root README, this plan | In review |
-| [1. Content analysis](#phase-1-content-analysis) | What the resume and LinkedIn give us to work with | Next |
-| [2. Data structure map](#phase-2-data-structure-map) | The map, started and then extended in every later phase | Next |
-| [3. Content roadmap](#phase-3-content-roadmap) | Every page, section and control, with its types | Next |
+| [1. Content analysis](#phase-1-content-analysis) | [What the resume and LinkedIn give us to work with](docs/content-analysis.md) | In review |
+| [2. Data structure map](#phase-2-data-structure-map) | [The map](docs/data-structure-map.md), started and then extended in every later phase | In review |
+| [3. Content roadmap](#phase-3-content-roadmap) | [Every page, section and control](docs/content-roadmap.md), with its types | In review |
 | [4. Front end roadmap](#phase-4-front-end-and-component-architecture-roadmap) | Component architecture for React | Waiting |
 | [5. Server API roadmap](#phase-5-server-side-api-roadmap) | Endpoints, contracts and backoffice | Waiting |
 | [6. Create the projects](#phase-6-create-the-projects) | Empty, running React and Umbraco projects | Waiting |
@@ -329,6 +329,10 @@ page, using the data structure map:
 | 7 | Are one-time codes sent by email, text or both? ([5](#5-sign-in-and-user-data)) | Phase 5 |
 | 8 | What is in the signed-in section? ([5](#5-sign-in-and-user-data)) | Phase 3 |
 | 9 | Is there any reason to store user data? ([5](#5-sign-in-and-user-data)) | Phase 5 |
+
+The content roadmap [recommends an answer](docs/content-roadmap.md#11-decisions-for-brice) to questions
+4, 5, 6 and 8, and found [no reason to store user data](docs/content-roadmap.md#is-there-a-reason-to-save-user-data)
+for question 9. They stay open until Brice decides.
 
 **Suggestions to consider**
 
