@@ -7,7 +7,7 @@ The site shows what Brice can do as a developer, and so does this repository. Th
 as readable as the pages it produces, so feel free to look around.
 
 > **Status: planning.** There is no application code yet. The [Master Plan](MASTER_PLAN.md) shows what
-> is coming and in what order.
+> is coming and in what order, and the [content roadmap](docs/content-roadmap.md) describes every page.
 
 ## What the site will be
 
@@ -45,6 +45,7 @@ Every folder worth explaining has its own README. Start here and follow the link
 | Where | What you will find |
 | --- | --- |
 | [MASTER_PLAN.md](MASTER_PLAN.md) | All requirements, the roadmap by phase, and the questions still open |
+| [docs](docs/README.md) | What is on each page, and the content model behind it |
 | [CLAUDE.md](CLAUDE.md) | The working rules for this repository, written for AI agents and useful to people too |
 | [LICENSE](LICENSE) | MIT |
 
